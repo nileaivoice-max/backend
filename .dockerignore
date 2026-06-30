@@ -24,6 +24,7 @@ dev.db
 test.db
 app/dev.db
 tests/
+docs/
 docker-compose*.yml
 pyproject.toml
 .pre-commit-config.yaml
