@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.sqlite3
+*.db
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Docker
+docker-compose.override.yml
+.env.*.local
+
+# Backend service
+backend/__pycache__/
+backend/.pytest_cache/
+backend/*.db
+backend/.env
+backend/__pycache__
+backend/.venv
+
+# Ignore build and deployment artifacts
+*.egg-info/
+*.eggs/
+build/
+dist/

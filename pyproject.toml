@@ -1,0 +1,11 @@
+[tool.black]
+line-length = 88
+include = '\.pyi?$'
+
+[tool.isort]
+profile = "black"
+known_first_party = ["app"]
+line_length = 88
+
+[tool.pylint]
+load-plugins = []
